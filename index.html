@@ -1,0 +1,70 @@
+
+<main class="game">
+  <header>
+    <h1>MUAY THAI <span>FIGHTER</span></h1>
+    <p class="subtitle">CAMINHO DO CAMPEÃO</p>
+  </header>
+
+  <section class="hud">
+    <div class="fighter-info">
+      <div class="info-line">
+        <span>VOCÊ · <b id="rank">PRAJIED BRANCO</b></span>
+        <span id="playerHpText">100 HP</span>
+      </div>
+      <div class="bar"><div id="hp" class="fill player-fill"></div></div>
+      <div class="info-line small-line">
+        <span>STAMINA</span><span id="staminaText">100%</span>
+      </div>
+      <div class="bar stamina-bar"><div id="stamina" class="fill stamina-fill"></div></div>
+    </div>
+
+    <div class="fighter-info enemy-info">
+      <div class="info-line">
+        <span id="boss">MESTRE 1</span>
+        <span id="enemyHpText">100 HP</span>
+      </div>
+      <div class="bar"><div id="ehp" class="fill enemy-fill"></div></div>
+      <div class="info-line small-line">
+        <span id="aiStatus">ANALISANDO</span>
+        <span id="wins">0 VITÓRIAS</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="arena">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="overlay" class="overlay">
+      <div class="overlay-card">
+        <p class="eyebrow">ACADEMIA DOS CAMPEÕES</p>
+        <h2 id="overlayTitle">MUAY THAI FIGHTER</h2>
+        <p id="overlayText">Derrote os 9 mestres para conquistar o Prajied Supremo.</p>
+        <button id="startBtn">COMEÇAR A LUTA</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="msg" class="message">Prepare-se para lutar!</div>
+
+  <section class="controls">
+    <div class="control-group movement">
+      <button data-key="a">◀</button>
+      <button data-key="w">PULAR</button>
+      <button data-key="s">AGACHAR</button>
+      <button data-key="d">▶</button>
+    </div>
+    <div class="control-group attacks">
+      <button data-key="j" class="attack-btn">SOCO <kbd>J</kbd></button>
+      <button data-key="k" class="attack-btn">CHUTE <kbd>K</kbd></button>
+      <button data-key="l" class="attack-btn">JOELHADA <kbd>L</kbd></button>
+      <button data-key=" " class="guard-btn">DEFENDER <kbd>ESPAÇO</kbd></button>
+    </div>
+    <button id="restartBtn" class="restart">RECOMEÇAR</button>
+  </section>
+
+  <p class="help">
+    A/D movimentar · W pular · S agachar · J soco · K chute · L joelhada ·
+    Espaço defender
+  </p>
+</main>
+
+
